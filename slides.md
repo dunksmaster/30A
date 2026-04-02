@@ -1,7 +1,7 @@
 ---
-title: Cursor Meetup Bangalore
+title: Cursor Meetup Tirana
 info: |
-  22 May 2025 · 7 PM – 9 PM · Bengaluru, Karnataka
+  Dua Space · Tirana · Hosted by Dori
 class: bg-[#0F0F0F] text-white text-center
 mdc: true
 theme: slidev-theme-cursor
@@ -9,120 +9,121 @@ layout: cover
 ---
 <div class="flex flex-col items-center gap-4">
   <h2 class="text-2xl font-bold">Access the Slides</h2>
-  <img src="./assets/slides_qr.png" alt="Cursor Logo" class="mx-auto" />
-  <a href="https://sanjeed5.github.io/cursor-slidev/" class="text-lg hover:underline">https://sanjeed5.github.io/cursor-slidev/</a>
+  <p class="text-neutral-400 max-w-xl">After GitHub Pages deploys, replace this block with your live URL and optional QR.</p>
+  <a href="https://dunkmaster.github.io/cursor-slidev/" class="text-lg hover:underline">https://dunkmaster.github.io/cursor-slidev/</a>
 </div>
 
 ---
 
 <GlowBackground>
-  <h1 class="text-6xl md:text-8xl font-bold tracking-tight text-white">Cursor Bangalore</h1>
+  <h1 class="text-6xl md:text-8xl font-bold tracking-tight text-white">Cursor Meetup Tirana</h1>
+  <p class="mt-6 text-xl text-white/80">AI-driven development × Cybersecurity</p>
 </GlowBackground>
 
 ---
 
-# Community Map
+# About this meetup
 
-<a href="https://lu.ma/cursorcommunity/map" target="_blank">
-  <img src="./assets/map.png" alt="Community Map" class="mx-auto my-auto" />
-</a>
+Hands-on evening with **AI-driven development** and **cybersecurity** — featuring the Cursor team.
 
----
-
-# Welcome
-
-- **Sanjeed** – Cursor Ambassador India, AI Consultant
-- Thanks to **Lightspeed India Partners** for the venue  
-- Thanks to **Utopia** for being our community partner
+- Live **Cursor demo**: AI agents, secure patterns, automated checks
+- **Hands-on** session: case studies, tips & tricks, open Q&A
+- **Networking** with developers, security folks, and AI enthusiasts
 
 ---
 
 # Agenda
 
-1. Welcome & Introductions  
-2. Cursor **Power Users Tips & Workflows**  
-3. Special Guest Speaker – **Eric Zakariasson** (Cursor)  
-4. Networking & Community  
+| Time | What |
+|------|------|
+| **18:30** | Arrival & registration |
+| **18:30** | Opening & presentation |
+| **18:45** | Cursor cybersecure demo & Q&A |
+| **19:15** | Hands-on, tips & tricks + Q&A |
+| **19:45** | Wrap-up |
+| **20:50** | Networking, food & drinks |
 
 ---
 
-# Speaker 1
+# Why participate?
 
-- **Anurag**: _Scaling a Portfolio of Products with Cursor_
-  - Indie Founder @productlogz, @quotesmatic_ai
-  - https://x.com/ak_8085
-
----
-
-# Speaker 2
-
-- **Darshill**: _Rapid Cross-Platform Refactors with Cursor Agent_
-  - Building http://Linkrunner.io
-  - Founding Team @bluelearn
+- Build **AI-powered dev tooling** and software automation in one focused evening
+- See Cursor applied to **real security workflows**
 
 ---
 
-# Speaker 3
+# Organizers & partners
 
-- **Siddhant Goswami**:
-  - Built & scaled 3 products to $10M+
-  - Building @100xengineers, 2 exits (Tapchief, Scenes)
-  - https://x.com/geeksiddhant
+- **Lead organizer**: Dorian Kane — Cloud/AI engineer & community builder
+- **Featured partner**: **Cursor** — the AI-powered IDE for modern development
 
----
-
-# Speaker 4
-
-- **Sanjeed**:
-  - Topic: _How I made these slides using Cursor and Background Agent demo_
-  - Applied AI consultant & Cursor Ambassador India
-  - Created [awesome-cursor-rules-mdc](https://github.com/sanjeed5/awesome-cursor-rules-mdc) - 1400+ stars
-  - Worked with Langchain on multi-turn evals in the [openevals repo by Langchain](https://github.com/langchain-ai/openevals?tab=readme-ov-file#acknowledgements)
-  - https://x.com/sanjeed_i · sanjeed.in
+This meetup brings together the Cursor team and Albania’s developer community to explore **AI-assisted secure development**.
 
 ---
 
-# Speaker 5
+# What you’ll experience
 
-- **Rudrag Rudraksh Karpe**: _Setting up cursor rules_
-  - LLM Engineer at ZS Associates
-  - Google Summer of Code Contributor @ openSUSE
-
----
-
-# Special Guest Speaker from Cursor!
-
-**Eric Zakariasson**  
-
-Follow him on X for best Cursor tips! -> (<https://x.com/ericzakariasson>)
-
-_Topic: Q&A with Bangalore Cursor Community_
+- **Live demo** — AI agents spotting issues, suggesting secure patterns, automating checks
+- **Hands-on** — practical case studies and implementation ideas
+- **Expert Q&A** — ask Cursor engineers about AI-assisted secure development
+- **Networking** — connect over food & drinks
 
 ---
 
-# Join the Cursor India Group
+# Who should attend?
 
-<div class="flex items-center justify-center h-full">
-<img src="./assets/cursor_india.png" alt="Cursor India" class="w-96" />
-</div>
-
----
-
-# Scan to Join
-
-<div class="flex items-center justify-center h-full">
-<img src="./assets/cursor_india_qr.jpeg" alt="QR Code" class="w-64" />
-</div>
-
-_Join our WhatsApp group & stay updated on all things Cursor_
+- Developers building with AI tools
+- Security engineers & **DevSecOps** practitioners
+- Startup founders exploring AI-powered workflows
+- Anyone curious about the future of **secure coding**
 
 ---
 
-# Thank You
-Questions? Reach out to me on X!
+# Why attend?
 
-- Website: <https://www.sanjeed.in>
-- Twitter: <https://x.com/sanjeed_i>
-- LinkedIn: <https://linkedin.com/in/msanjeed>
+- Actionable ways to weave AI into your **security workflow**
+- Early perspective on Cursor’s **cybersecurity** direction
+- Meet Tirana’s builders and security community
+- Food, drinks, and good conversation
 
-<small>© Cursor Community</small> 
+---
+
+# Location
+
+**Dua Space**  
+Rruga Naim Frashëri, Tiranë 1001, Albania
+
+---
+
+# Register
+
+**[Cursor Meetup Tirana on Luma](https://luma.com/3da7utkb)**
+
+Registration may ask you to verify token ownership with your wallet (per event setup).
+
+---
+
+# Share these slides anywhere
+
+This deck uses the **Cursor Slidev kit**:
+
+- **Cursor theme** (`slidev-theme-cursor`) for on-brand slides
+- **GitHub Actions** → **GitHub Pages** on push to `main` (see `.github/workflows/deploy.yml`)
+
+After deploy, share: `https://<your-username>.github.io/<repo>/`
+
+---
+
+# Ambassador assets
+
+Design files and shared assets for Cursor ambassadors:
+
+**[Shared — Cursor Ambassador assets (Figma)](https://www.figma.com/design/dR7pVwUJqo61cIBqhgzOjB/Shared---Cursor-Ambassador-assets?node-id=0-1&t=tdUUUjvFxgZKJXE8-1)**
+
+---
+
+# Thank you
+
+Questions? Connect with the host on Luma and see you at **Dua Space**.
+
+<small>© Cursor Community · [Event](https://luma.com/3da7utkb)</small>
